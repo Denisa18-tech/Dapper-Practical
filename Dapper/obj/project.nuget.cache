@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "JsKXpe/f270=",
+  "success": true,
+  "projectFilePath": "D:\\.NET files\\Project2\\Project2\\Project2.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\denisa\\.nuget\\packages\\dapper\\2.1.79\\dapper.2.1.79.nupkg.sha512",
+    "C:\\Users\\denisa\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.0\\microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\denisa\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.0\\microsoft.extensions.logging.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\denisa\\.nuget\\packages\\npgsql\\10.0.2\\npgsql.10.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}
